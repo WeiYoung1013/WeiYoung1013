@@ -1,12 +1,21 @@
 # He Jiayang (何家阳)
 
-<p align="center">
-  <img src="./preview.gif" alt="Personal GIF" width="72" />
-  &nbsp;&nbsp;
-  <img src="./preview2.gif" alt="Another personal GIF" width="72" />
-</p>
+<table align="center" width="420">
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <img src="./preview.gif" alt="Personal GIF" width="160" height="160" />
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <img src="./preview2.gif" alt="Another personal GIF" width="160" height="160" />
+    </td>
+  </tr>
+</table>
 
-[Homepage](https://weiyoung1013.github.io/) · [Email](mailto:12213023@mail.sustech.edu.cn)
+<p align="center">
+  <a href="https://weiyoung1013.github.io/">Homepage</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:12213023@mail.sustech.edu.cn">Email</a>
+</p>
 
 Computer Science at **Southern University of Science and Technology (SUSTech)**.
 
