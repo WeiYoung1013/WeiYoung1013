@@ -1,26 +1,18 @@
-# He Jiayang (何家阳)
-
-<table align="center" width="420">
-  <tr>
-    <td width="50%" align="center" valign="middle">
-      <img src="./preview.gif" alt="Personal GIF" width="160" height="160" />
-    </td>
-    <td width="50%" align="center" valign="middle">
-      <img src="./preview2.gif" alt="Another personal GIF" width="160" height="160" />
-    </td>
-  </tr>
-</table>
+<a href="https://weiyoung1013.github.io/">
+  <picture>
+    <source media="(max-width: 540px) and (prefers-color-scheme: dark)" srcset="./assets/jh-mobile-dark.png">
+    <source media="(max-width: 540px)" srcset="./assets/jh-mobile-light.png">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/jh-dark.png">
+    <img width="100%" src="./assets/jh-light.png" alt="Jiayang He · SUSTech · Robot learning and sim-to-real. I teach humanoid robots new skills in simulation, then find out what breaks on real hardware.">
+  </picture>
+</a>
 
 <p align="center">
-  <a href="https://weiyoung1013.github.io/">Homepage</a>
+  <a href="https://weiyoung1013.github.io/">Research</a>
+  &nbsp;·&nbsp;
+  <a href="https://weiyoung1013.github.io/#off-duty">Off duty</a>
+  &nbsp;·&nbsp;
+  <a href="https://weiyoung1013.github.io/blog.html">Blog</a>
   &nbsp;·&nbsp;
   <a href="mailto:12213023@mail.sustech.edu.cn">Email</a>
 </p>
-
-Computer Science at **Southern University of Science and Technology (SUSTech)**.
-
-## Interests
-
-- Embodied AI, humanoid robotics, and multimodal learning.
-- Dynamic, contact-rich robot skills and getting them to work beyond simulation.
-- MACG, music, and **E.M.T!!!**
